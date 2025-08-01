@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="td_baitap">
+        <h1>Bài 1: Tính lương tháng theo yêu cầu đề bài</h1>
+        <p>Lương 1 ngày là: 100.000 VNĐ <br> Nhập số ngày làm việc.</p>
+        <input style="margin: 20px 5px" type="text" id="soNgayLam" placeholder="Nhập số ngày làm việc">
+        <button onclick="btnTinhLuong()" id="btnTinhLuong">Tính lương</button>
+        <h2 id="result"></h2>
+    </div>
+
+    <div id="td_baitap">
+        <h1>Bài 2: Tính giá trị trung bình</h1>
+        <p>Nhập vào 5 số thực.</p>
+        <input type="number" class="so1 so" placeholder="Số 1">
+        <input type="number" class="so2 so" placeholder="Số 2">
+        <input type="number" class="so3 so" placeholder="Số 3">
+        <input type="number" class="so4 so" placeholder="Số 4">
+        <input type="number" class="so5 so" placeholder="Số 5">
+        <button onclick="btnTinhTrungBinh()" id="btnTinhTrungBinh">Tính trung bình</button>
+        <h2 id="result2"></h2>
+    </div>
+
+    <div id="td_baitap">
+        <h1>Bài 3: Quy đổi tiền</h1>
+        <p>1 USD = 23.500 VND <br> Nhập số tiền USD cần quy đổi sang VND.</p>
+        <input type="text" id="USD" placeholder="Nhập số tiền USD">
+        <button onclick="btnQuyDoiTien()" id="btnQuyDoiTien">Quy đổi</button>
+        <h2 id="result3"></h2>
+    </div>
+
+    <div id="td_baitap">
+        <h1>Bài 4: Tính diện tích, chu vi hình chữ nhật</h1>
+        <p>Nhập chiều dài và chiều rộng của hình chữ nhật.</p>
+        <input type="text" id="chieuDai" placeholder="Nhập chiều dài">
+        <input type="text" id="chieuRong" placeholder="Nhập chiều rộng">
+        <button onclick="btnChuViDienTich()" id="btnTinhChuViDienTich">Tính chu vi và diện tích</button>
+        <h2 id="dientich"></h2>
+        <h2 id="chuvi"></h2>
+    </div>
+
+    <div id="td_baitap">
+        <h1>Bài 5: Tính tổng 2 ký số</h1>
+        <p>Nhập vào một số có 2 chữ số.</p>
+        <input type="text" id="number" placeholder="Nhập số có 2 chữ số">
+        <button onclick="btnTongKySo()" id="btnTongKySo">Tính tổng</button>
+        <h2 id="result6"></h2>
+    </div>
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
